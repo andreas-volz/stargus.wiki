@@ -8,3 +8,4 @@ Intention is to link available information for file format details.
 * .chk -> ([Link](https://www.starcraftai.com/wiki/CHK_Format) / [Link](http://www.staredit.net/wiki/index.php/Scenario.chk))
 * .scm -> StarCraft Map (a MPQ encoded .chk file that contains the maps)
 * .scx -> StarCraft maps, but modified from original game. There're some with brood Wars.
+* .grp -> Sprite Image Format ([Link](http://www.staredit.net/wiki/index.php?title=GRP_Image_Format))

@@ -5,6 +5,7 @@ Intention is to link available information for file format details.
 * MPQ -> MoPaQ ([Link](http://www.zezula.net/en/mpq/main.html))
 
 ## Extracted Sub-File Format
+[Overview](http://www.staredit.net/wiki/index.php?title=Modding_Files_Overview)
 * .chk -> ([Link](https://www.starcraftai.com/wiki/CHK_Format) / [Link](http://www.staredit.net/wiki/index.php/Scenario.chk))
 * .scm -> StarCraft Map (a MPQ encoded .chk file that contains the maps)
 * .scx -> StarCraft maps, but modified from original game. There're some with brood Wars.

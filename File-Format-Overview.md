@@ -1,8 +1,10 @@
 Intention is to link available information for file format details.
 
 ## Main Database Format
-* CASC 
-* MPQ
+* CASC -> Content Addressable Storage Container ([Link](http://www.zezula.net/en/casc/main.html))
+* MPQ -> MoPaQ ([Link](http://www.zezula.net/en/mpq/main.html))
 
 ## Extracted Sub-File Format
-* .chk ([Link1](https://www.starcraftai.com/wiki/CHK_Format) / [Link2](http://www.staredit.net/wiki/index.php/Scenario.chk))
+* .chk -> ([Link](https://www.starcraftai.com/wiki/CHK_Format) / [Link](http://www.staredit.net/wiki/index.php/Scenario.chk))
+* .scm -> StarCraft Map (a MPQ encoded .chk file that contains the maps)
+* .scx -> StarCraft maps, but modified from original game. There're some with brood Wars.

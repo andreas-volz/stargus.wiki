@@ -5,3 +5,4 @@ This page collects alternative implementations that aims to create a free St*rcr
 * [Chkdraft](https://github.com/TheNitesWhoSay/Chkdraft) - some sort of map editor, have to try
 * [SCSharp](https://github.com/toshok/scsharp) - C# implementation
 * [PyMS](https://githubmemory.com/repo/poiuyqwert/PyMS) - PyMS is a cross platform BroodWar modding suite written using Python. PyMS contains 15 programs to edit most of the file types you will encounter while modding.
+* [PyMS-Veeq](https://gitlab.com/Veeq7/PyMS-Veeq/-/tree/master) - Maybe a newer version of PyMS?

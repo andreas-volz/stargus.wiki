@@ -11,6 +11,9 @@ Intention is to link available information for file format details.
 * .scx -> StarCraft maps, but modified from original game. There're some with brood Wars.
 * .grp -> Sprite Image Format ([Link](http://www.staredit.net/wiki/index.php?title=GRP_Image_Format))
 * .fnt -> Font files [Link](http://www.stormcoast-fortress.net/cntt/formats/font/) / [Link](https://bitbucket.org/ilwar2/fontblizzard/src/master/fontBlizzard/)
+* Tilesets (CV5, VF4, VR4, VX4, WPE) -> [Link](http://www.staredit.net/wiki/index.php?title=Modding_Files_Overview#Tileset_Files)
+  
 
 ## Maybe helpfull tools
 * http://kaitai.io/
+* [Mapeditor](https://www.mapeditor.org/) could be used while development for tileset definition

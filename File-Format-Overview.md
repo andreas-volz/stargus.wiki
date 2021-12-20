@@ -22,3 +22,6 @@ Intention is to link available information for file format details.
 * http://kaitai.io/
 * [Mapeditor](https://www.mapeditor.org/) could be used while development for tileset definition
 * [IceCC](https://sfsrealm.hopto.org/downloads/IceCC.html)
+* https://www.dbml.org/home/
+* https://dbdiagram.io/home
+* https://dbdocs.io/

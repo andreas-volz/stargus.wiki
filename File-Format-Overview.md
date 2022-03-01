@@ -16,7 +16,7 @@ Intention is to link available information for file format details.
 * .grp -> Sprite Image Format ([Link](http://www.staredit.net/wiki/index.php?title=GRP_Image_Format))
 * .fnt -> Font files [Link](http://www.stormcoast-fortress.net/cntt/formats/font/) / [Link](https://bitbucket.org/ilwar2/fontblizzard/src/master/fontBlizzard/)
 * Tilesets (CV5, VF4, VR4, VX4, WPE) -> [Link](http://www.staredit.net/wiki/index.php?title=Modding_Files_Overview#Tileset_Files)
-  
+* http://www.stormcoast-fortress.net/ -> File Specs chapter
 
 ## Maybe helpfull tools
 * http://kaitai.io/

@@ -19,7 +19,8 @@ Intention is to link available information for file format details.
 * Tilesets (CV5, VF4, VR4, VX4, WPE) -> [Link](http://www.staredit.net/wiki/index.php?title=Modding_Files_Overview#Tileset_Files)
 * http://www.stormcoast-fortress.net/ -> File Specs chapter
 * https://sourceforge.net/p/stratlas/wiki/browse_pages/
-* [Starcraft Editing Bible](https://www.campaigncreations.org/forum/viewtopic.php?t=1184)
+* [Starcraft Editing Bible](http://web.archive.org/web/20060619041013/http://campaigncreations.org/starcraft/bible/)
+* [Starcraft Editing Bible - Forum](https://www.campaigncreations.org/forum/viewtopic.php?t=1184)
 * https://github.com/toshok/scsharp/wiki/FileSpecs
 
 ## Maybe helpfull tools

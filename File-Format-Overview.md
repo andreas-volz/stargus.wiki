@@ -20,6 +20,7 @@ Intention is to link available information for file format details.
 * http://www.stormcoast-fortress.net/ -> File Specs chapter
 * https://sourceforge.net/p/stratlas/wiki/browse_pages/
 * [Starcraft Editing Bible](https://www.campaigncreations.org/forum/viewtopic.php?t=1184)
+* https://github.com/toshok/scsharp/wiki/FileSpecs
 
 ## Maybe helpfull tools
 * http://kaitai.io/

@@ -48,6 +48,8 @@ There are several magic positions in the palette which have a special meaning.
 * #200-#254: 
   * Tileset specific RGB values (Badlands, Installation,...)
   * Used to generate some sort of alpha effect with the used background
+* #255
+  * Full transparency
 
 The *fram.grp images are colored with palette indexes #192-#193 for the shields outline, #208-#211 for the normal wireframe style (with random coloring), and #216-#219 for the heatmap style (like zerg).
 

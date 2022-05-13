@@ -79,3 +79,6 @@ As there is not a 100% correct formula to do a "un-pre-multiply" calculation a p
 
 ### WPE Palette
 A WPE palette is used in the tileset specific palettes. On file level this is a RGBx format where the fourth component is unused and thrown away while processing. The Contructor of class Palette is able to hide this and in further refering a WPE palette could be seen as normal PCX palette.
+
+## Link to images.dat
+The images.dat parser offeres the functions `draw_function()` and `remapping()` to find out which palette is used to generate an image from a GRP file.

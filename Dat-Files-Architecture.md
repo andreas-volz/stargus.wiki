@@ -1,0 +1,2 @@
+[Edit in Draw.io](https://app.diagrams.net/?mode=github#Handreas-volz%2Fstargus%2Fmaster%2Fdoc%2Fsc_dat_architecture)
+![](https://github.com/andreas-volz/stargus/blob/master/doc/sc_dat_architecture.drawio.png)

@@ -29,3 +29,5 @@ The concept in Starcraft is pretty interesting. All PCX palettes share some area
 
 ![tunit_pcx.png](https://github.com/andreas-volz/stargus/wiki/images/tunit_map.png)
 
+In the context of startool classes this is realized by this function call Pcx::mapIndexPalette().
+

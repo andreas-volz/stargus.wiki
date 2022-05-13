@@ -10,6 +10,9 @@ When Starcraft 1 was released in 1998 this argument was really valid and allows 
 
 As comparison the [RGBA](https://en.wikipedia.org/wiki/RGBA_color_model) image type allows more flexible features like real alpha blending. So some palette images are converted into RGBA images while the exporting. But this will be explained in details later.
 
+## GRP Files and Palettes
+This article doesn't cover any details about GRP files. Only the fact that the GRP file contains the pixel information and reference to a RGB palette but no RGB color information at all. The RGB color information is stored in the different palette types. So different visual effects could be realized with the same pixel information. This was a huge benefit in regards of speed and space in 1998. 
+
 ## Different Palette types
 There are basically three different palette types in Starcraft which will be explained in more details here and also the startool implementation.
 1. PCX Palette
@@ -19,6 +22,7 @@ There are basically three different palette types in Starcraft which will be exp
 ### PCX Palette
 The game\\tunit.pcx is a good example to explain the PCX Palette. It's just not really used inside of Stargus as player coloring in a Stratagus engine feature. But this is no problem. It is the same concept with each palette.
 
-So here you see how the PCX file looks like in Gimp with the palette windows opened:
+So here you see how the PCX file looks like in Gimp (left part) with the palette windows (right part) opened:
 ![tunit_pcx.png](https://github.com/andreas-volz/stargus/wiki/images/tunit_pcx.png)
 
+The concept in Starcraft is pretty interesting. All PCX palettes share some areas in the data which always contain the same RGB information. So for those areas it has no difference which palette is used. Other palette indices have a special meaning which is explained later.

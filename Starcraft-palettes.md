@@ -1,0 +1,11 @@
+#Abstract
+The meaning of this article is to document the basic understanding of what different palette types are existing in Starcraft, what is their difference and for what are they used.
+
+#Palette Image Basic
+A palette image or indexed color image is...
+
+_"a technique to manage digital images' colors in a limited fashion, in order to save computer memory and file storage, while speeding up display refresh and file transfers. It is a form of vector quantization compression"_ **Source:** [Wikipedia](https://en.wikipedia.org/wiki/Indexed_color)
+
+When Starcraft 1 was released in 1998 this argument was really valid and allows great graphical features on a really slow hardware in comparison with today. The limitations of palette images (e.g. no alpha transparency) have been worked around sometimes in a very creative way by Blizzard engineers.
+
+#

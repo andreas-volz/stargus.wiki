@@ -35,3 +35,17 @@ Following image shows how startool could use this mechanism to generate the same
 
 ![marine_mapping.png](https://github.com/andreas-volz/stargus/wiki/images/marine_mapping.png)
 
+There are several magic positions in the palette which have a special meaning.
+
+* #0
+  * Black color
+  * Shared same RGB between all palettes
+* #1-#13:
+  * Remapping specific colors
+  * e.g. Unit coloring or command icon palette in different color schemes
+* #14-#199
+  * Shared same RGB between all palettes
+* #200-#254: 
+  * Tileset specific RGB values (Badlands, Installation,...)
+  * Used to generate some sort of alpha effect with the used background
+

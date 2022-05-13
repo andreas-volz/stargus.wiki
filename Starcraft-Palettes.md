@@ -50,13 +50,17 @@ There are several magic positions in the palette which have a special meaning.
   * Used to generate some sort of alpha effect with the used background
 
 ### PCX2D Palette
-The basic concept is similar as with normal PCX palettes. The pixel position in the image data is used to remap the palette and so generate a new palette to export GRP images. The difference here is that a second dimension is used to generate some "blending effect" with the background pixels.
+The basic concept is similar as with normal PCX palettes. The pixel position in the image data is used to remap the palette and so generate a new palette to export GRP images. The difference here is that a second dimension is used to generate some "blending effect" with the background pixels. This is called "pre-multiplied alpha" effect.
 
 ![ofire.png](https://github.com/andreas-volz/stargus/wiki/images/ofire.png)
 
 The game basically samples the pixel indices of the terrain/units/images beneath it and cross-references them with those of the GRP image. For example, if one pixel on the GRP image is index 8 in the GRP, and the visible pixel beneath is index 64, the game will use the color found at Row 8 Column 65 in ofire.pcx. The game will reference the palette index of that pixel in ofire.pcx to color the pixel in-game according to the color found at that index number in the tileset palette. For more details about the algorithm please check the source code.
 
+The Stratagus engine doesn't have the feature to support that feature of palette based alpha blending simulation effect. But it offers a much more flexible feature with RGBA image blending. First see here an example of a generated alpha transparent explosion.
 
+![explosion_alpha.png](https://github.com/andreas-volz/stargus/wiki/images/explosion_alpha.png)
+
+As there is not a 100% correct formula to do a "un-pre-multiply" calculation a pretty good algorithm is implemented in startool to calculate a alpha effect by first applying a maximum brightness and then blending against a reference color (here: black). Afterwards the image is saves as real RGBA data image. The advantage is that this image could be blend over each background and not limited to the pre-multiplied pixel of the PCX2D palette.
 
 ### WPE Palette
 A WPE palette is used in the tileset specific palettes. On file level this is a RGBx format where the fourth component is unused and thrown away while processing. The Contructor of class Palette is able to hide this and in further refering a WPE palette could be seen as normal PCX palette.

@@ -49,3 +49,8 @@ There are several magic positions in the palette which have a special meaning.
   * Tileset specific RGB values (Badlands, Installation,...)
   * Used to generate some sort of alpha effect with the used background
 
+### PCX2D Palette
+tbd
+
+### WPE Palette
+A WPE palette is used in the tileset specific palettes. On file level this is a RGBx format where the fourth component is unused and thrown away while processing. The Contructor of class Palette is able to hide this and in further refering a WPE palette could be seen as normal PCX palette.

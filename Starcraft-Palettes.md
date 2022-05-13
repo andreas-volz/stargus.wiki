@@ -49,6 +49,19 @@ There are several magic positions in the palette which have a special meaning.
   * Tileset specific RGB values (Badlands, Installation,...)
   * Used to generate some sort of alpha effect with the used background
 
+The *fram.grp images are colored with palette indexes #192-#193 for the shields outline, #208-#211 for the normal wireframe style (with random coloring), and #216-#219 for the heatmap style (like zerg).
+
+According to the amount of missing health/shields, these pixels are remapped to the following positions in twire.pcx (beginning with full HP from the left):
+
+* #192 (inner shields): 3, 4, 5, 6, 7, 8, 9, 2
+* #193 (outer shields): 4, 5, 6, 7, 8, 9, 2, 2
+* #208-211 (wireframe sections): 1, 0, 10
+* #216 (bright inner heatmap): 0, 1, 1, 19, 19, 14
+* #217 (dark inner heatmap): 1, 18, 18, 11, 11, 6
+* #218 (bright outer heatmap): 18, 20, 20, 10, 13, 7
+* #219 (dark outer heatmap): 10, 12, 16, 16, 6, 8
+* Positions #15, #17, and #21-#23 in twire.pcx appear to be unused, at least under normal circumstances.
+
 ### PCX2D Palette
 The basic concept is similar as with normal PCX palettes. The pixel position in the image data is used to remap the palette and so generate a new palette to export GRP images. The difference here is that a second dimension is used to generate some "blending effect" with the background pixels. This is called "pre-multiplied alpha" effect.
 

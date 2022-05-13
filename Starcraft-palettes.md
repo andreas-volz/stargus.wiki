@@ -8,4 +8,11 @@ _"a technique to manage digital images' colors in a limited fashion, in order to
 
 When Starcraft 1 was released in 1998 this argument was really valid and allows great graphical features on a really slow hardware in comparison with today. The limitations of palette images (e.g. no alpha transparency) have been worked around sometimes in a very creative way by Blizzard engineers.
 
-#
+## Different Palette types
+There are basically three different palette types in Starcraft which will be explained in more details here and also the startool implementation.
+1. PCX Palette
+2. PCX2D Palette
+3. WPE Palette
+
+### PCX Palette
+eee

@@ -50,7 +50,8 @@ There are several magic positions in the palette which have a special meaning.
   * Used to generate some sort of alpha effect with the used background
 
 ### PCX2D Palette
-tbd
+
+![ofire.png](https://github.com/andreas-volz/stargus/wiki/images/ofire.png)
 
 ### WPE Palette
 A WPE palette is used in the tileset specific palettes. On file level this is a RGBx format where the fourth component is unused and thrown away while processing. The Contructor of class Palette is able to hide this and in further refering a WPE palette could be seen as normal PCX palette.

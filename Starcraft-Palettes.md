@@ -75,7 +75,7 @@ The Stratagus engine doesn't have the feature to support that feature of palette
 
 ![explosion_alpha.png](https://github.com/andreas-volz/stargus/wiki/images/explosion_alpha.png)
 
-As there is not a 100% correct formula to do a "un-pre-multiply" calculation a pretty good algorithm is implemented in startool to calculate a alpha effect by first applying a maximum brightness and then blending against a reference color (here: black). Afterwards the image is saves as real RGBA data image. The advantage is that this image could be blend over each background and not limited to the pre-multiplied pixel of the PCX2D palette.
+As there is not a 100% correct formula to do a "un-pre-multiply" calculation a pretty good algorithm is implemented in startool to calculate a alpha effect by first applying a maximum brightness and then blending against a reference color (here: black). Afterwards the image is saved as real RGBA data image. The advantage is that this image could be blend over each background and not limited to the pre-multiplied pixel of the PCX2D palette.
 
 ### WPE Palette
 A WPE palette is used in the tileset specific palettes. On file level this is a RGBx format where the fourth component is unused and thrown away while processing. The Contructor of class Palette is able to hide this and in further refering a WPE palette could be seen as normal PCX palette.

@@ -25,4 +25,4 @@ The game\\tunit.pcx is a good example to explain the PCX Palette. It's just not 
 So here you see how the PCX file looks like in Gimp (left part) with the palette windows (right part) opened:
 ![tunit_pcx.png](https://github.com/andreas-volz/stargus/wiki/images/tunit_pcx.png)
 
-The concept in Starcraft is pretty interesting. All PCX palettes share some areas in the data which always contain the same RGB information. So for those areas it has no difference which palette is used. Other palette indices have a special meaning which is explained later.
+The concept in Starcraft is pretty interesting. All PCX palettes share some areas in the data which always contain the same RGB information. So for those areas it has no difference which palette is used. Other palette indices have a special meaning which is explained later. But in this example about unit coloring the magic indices are from #8 to #15 in the palette.

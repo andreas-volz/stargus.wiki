@@ -50,8 +50,13 @@ There are several magic positions in the palette which have a special meaning.
   * Used to generate some sort of alpha effect with the used background
 
 ### PCX2D Palette
+The basic concept is similar as with normal PCX palettes. The pixel position in the image data is used to remap the palette and so generate a new palette to export GRP images. The difference here is that a second dimension is used to generate some "blending effect" with the background pixels.
 
 ![ofire.png](https://github.com/andreas-volz/stargus/wiki/images/ofire.png)
+
+The game basically samples the pixel indices of the terrain/units/images beneath it and cross-references them with those of the GRP image. For example, if one pixel on the GRP image is index 8 in the GRP, and the visible pixel beneath is index 64, the game will use the color found at Row 8 Column 65 in ofire.pcx. The game will reference the palette index of that pixel in ofire.pcx to color the pixel in-game according to the color found at that index number in the tileset palette. For more details about the algorithm please check the source code.
+
+
 
 ### WPE Palette
 A WPE palette is used in the tileset specific palettes. On file level this is a RGBx format where the fourth component is unused and thrown away while processing. The Contructor of class Palette is able to hide this and in further refering a WPE palette could be seen as normal PCX palette.

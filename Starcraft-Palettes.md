@@ -8,6 +8,8 @@ _"a technique to manage digital images' colors in a limited fashion, in order to
 
 When Starcraft 1 was released in 1998 this argument was really valid and allows great graphical features on a really slow hardware in comparison with today. The limitations of palette images (e.g. no alpha transparency) have been worked around sometimes in a very creative way by Blizzard engineers.
 
+As comparison the [RGBA](https://en.wikipedia.org/wiki/RGBA_color_model) image type allows more flexible features like real alpha blending. So some palette images are converted into RGBA images while the exporting. But this will be explained in details later.
+
 ## Different Palette types
 There are basically three different palette types in Starcraft which will be explained in more details here and also the startool implementation.
 1. PCX Palette
@@ -15,4 +17,3 @@ There are basically three different palette types in Starcraft which will be exp
 3. WPE Palette
 
 ### PCX Palette
-eee

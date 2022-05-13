@@ -1,9 +1,5 @@
 Intention is to link available information for file format details.
 
-## Dat Files Architecture
-[Edit in Draw.io](https://app.diagrams.net/?mode=github#Handreas-volz%2Fstargus%2Fmaster%2Fdoc%2Fsc_dat_architecture)
-![](https://github.com/andreas-volz/stargus/blob/master/doc/sc_dat_architecture.drawio.png)
-
 ## Main Database Format
 * CASC -> Content Addressable Storage Container ([Link](http://www.zezula.net/en/casc/main.html))
 * MPQ -> MoPaQ ([Link](http://www.zezula.net/en/mpq/main.html))

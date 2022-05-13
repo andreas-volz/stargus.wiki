@@ -17,3 +17,8 @@ There are basically three different palette types in Starcraft which will be exp
 3. WPE Palette
 
 ### PCX Palette
+The game\\tunit.pcx is a good example to explain the PCX Palette. It's just not really used inside of Stargus as player coloring in a Stratagus engine feature. But this is no problem. It is the same concept with each palette.
+
+So here you see how the PCX file looks like in Gimp with the palette windows opened:
+![tunit_pcx.png](https://github.com/andreas-volz/stargus/wiki/images/tunit_pcx.png)
+

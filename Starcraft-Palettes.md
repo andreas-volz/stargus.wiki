@@ -27,5 +27,5 @@ So here you see how the PCX file looks like in Gimp (left part) with the palette
 
 The concept in Starcraft is pretty interesting. All PCX palettes share some areas in the data which always contain the same RGB information. So for those areas it has no difference which palette is used. Other palette indices have a special meaning which is explained later. But in this example about unit coloring the magic indices are from #8 to #15 in the palette. The following picture will show you a Gimp mock-up what happens in the engine (or startool). It basically copies the image position (here the red unit) colors from their respective position into the palette position. To copy which color to which place is somehow very magic and will be documented below as far as known and relevant for stargus.
 
-![tunit_pcx.png](https://github.com/andreas-volz/stargus/wiki/images/tunit_red_pcx.png)
+![tunit_pcx.png](https://github.com/andreas-volz/stargus/wiki/images/tunit_map.png)
 

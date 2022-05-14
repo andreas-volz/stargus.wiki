@@ -71,7 +71,7 @@ The basic concept is similar as with normal PCX palettes. The pixel position in 
 
 The game basically samples the pixel indices of the terrain/units/images beneath it and cross-references them with those of the GRP image. For example, if one pixel on the GRP image is index 8 in the GRP, and the visible pixel beneath is index 64, the game will use the color found at Row 8 Column 65 in ofire.pcx. The game will reference the palette index of that pixel in ofire.pcx to color the pixel in-game according to the color found at that index number in the tileset palette. For more details about the algorithm please check the source code.
 
-The Stratagus engine doesn't have the feature to support that feature of palette based alpha blending simulation effect. But it offers a much more flexible feature with RGBA image blending. First see here an example of a generated alpha transparent explosion.
+The Stratagus engine doesn't have an implementation to support that feature of palette based alpha blending simulation effect. But it offers a much more flexible feature with RGBA image blending. First see here an example of a generated alpha transparent explosion.
 
 ![explosion_alpha.png](https://github.com/andreas-volz/stargus/wiki/images/explosion_alpha.png)
 

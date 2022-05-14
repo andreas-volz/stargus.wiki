@@ -12,7 +12,7 @@ Intention is to link available information for file format details.
 * .grp -> Sprite Image Format ([Link](http://www.staredit.net/wiki/index.php?title=GRP_Image_Format))
 * .grp -> https://sourceforge.net/p/stratlas/wiki/GRP/
 * .fnt -> Font files [Link](http://www.stormcoast-fortress.net/cntt/formats/font/) / [Link](https://bitbucket.org/ilwar2/fontblizzard/src/master/fontBlizzard/)
-* Tilesets (CV5, VF4, VR4, VX4, WPE) -> [Link](http://www.staredit.net/wiki/index.php?title=Modding_Files_Overview#Tileset_Files)
+* Tilesets (CV5, VF4, VR4, VX4, WPE) -> [Link](http://www.staredit.net/wiki/index.php?title=Terrain_Format)
 * http://www.stormcoast-fortress.net/ -> File Specs chapter
 * https://sourceforge.net/p/stratlas/wiki/browse_pages/
 * [Starcraft Editing Bible](http://web.archive.org/web/20060619041013/http://campaigncreations.org/starcraft/bible/)

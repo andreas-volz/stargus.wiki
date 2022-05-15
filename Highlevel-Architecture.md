@@ -1,0 +1,1 @@
+![stargus_architecture.png](https://github.com/andreas-volz/stargus/wiki/images/stargus_architecture.png)

@@ -50,6 +50,7 @@ There are several magic positions in the palette which have a special meaning.
   * Used to generate some sort of semi-alpha effect with the used background in the original engine
 * #255
   * White color
+  * Shared same RGB between all palettes
 
 Transparent pixels are encoded direct in the GRP format itself and not the palette. So when converting a GRP to PNG you've to take care to map the transparent pixels to an unused palette entry (e.g. #254 in case of units).
 

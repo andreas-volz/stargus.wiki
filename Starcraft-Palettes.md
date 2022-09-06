@@ -47,9 +47,11 @@ There are several magic positions in the palette which have a special meaning.
   * Shared same RGB between all palettes
 * #200-#254: 
   * Tileset specific RGB values (Badlands, Installation,...)
-  * Used to generate some sort of alpha effect with the used background
+  * Used to generate some sort of semi-alpha effect with the used background in the original engine
 * #255
-  * Full transparency
+  * White color
+
+Transparent pixels are encoded direct in the GRP format itself and not the palette. So when converting a GRP to PNG you've to take care to map the transparent pixels to an unused palette entry (e.g. #254 in case of units).
 
 The *fram.grp images are colored with palette indexes #192-#193 for the shields outline, #208-#211 for the normal wireframe style (with random coloring), and #216-#219 for the heatmap style (like zerg).
 

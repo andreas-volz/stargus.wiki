@@ -52,7 +52,7 @@ There are several magic positions in the palette which have a special meaning.
   * White color
   * Shared same RGB between all palettes
 
-Transparent pixels are encoded direct in the GRP format itself and not the palette. So when converting a GRP to PNG you've to take care to map the transparent pixels to an unused palette entry (e.g. #254 in case of units).
+Transparent pixels are encoded direct in the GRP format itself and not the palette mapping.
 
 The *fram.grp images are colored with palette indexes #192-#193 for the shields outline, #208-#211 for the normal wireframe style (with random coloring), and #216-#219 for the heatmap style (like zerg).
 

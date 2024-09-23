@@ -1,1 +1,5 @@
-[https://app.diagrams.net/?mode=github#Handreas-volz%2Fstargus%2Fmaster%2Fdoc%2Fiscript_bin.drawio](Edit in draw.io)
+Documentation for iscript.bin
+
+[Edit in draw.io](https://app.diagrams.net/?mode=github#Handreas-volz%2Fstargus%2Fmaster%2Fdoc%2Fiscript_bin.drawio)
+
+tbd png export
